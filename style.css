@@ -1,0 +1,222 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+ --White: hsl(0, 0%, 100%);
+ --Stone100: hsl(30, 54%, 90%);
+ --Stone150: hsl(30, 18%, 87%);
+ --Stone600: hsl(30, 10%, 34%);
+  --Stone900: hsl(24, 5%, 18%);
+
+--Brown800: hsl(14, 45%, 36%);
+
+--Rose800: hsl(332, 51%, 32%);
+--Rose50: hsl(330, 100%, 98%);
+
+}
+
+
+
+body {
+    /* background-color:  var(--Stone150); */
+    padding: 90px;
+    background-color: var(--Stone100);
+   
+    
+    
+
+}
+
+.container {
+    width: 650px;
+    /* border: 2px solid black; */
+    background-color: white;
+    border-radius: 12px;
+    height: auto;
+    
+    margin: 0 auto;
+   padding: 20px;
+   width: 50%;
+  
+   
+}
+
+.Preparation {
+    color: var(--Rose800);
+    padding: 20px;
+    
+}
+
+.list{
+    color: var(--Stone600);
+    padding: 10px; 
+}
+
+.ingredients {
+    color: var(--Brown800);
+    padding: 10px;
+}
+
+.lists {
+    color: var(--Stone600);
+    padding: 10px;
+}
+
+.instructions {
+    color: var(--Brown800);
+    padding: 20px;
+}
+
+.numbers {
+    color: var(--Stone600);
+    padding: 20px;
+}
+
+/* .straight {
+    display: flex;
+
+} */
+
+.nutrition {
+    color: var(--Brown800);
+    padding: 20px;
+}
+.text {
+    padding: 10px;
+    color: var(--Stone600);
+}
+
+.nutrition_row {
+    display: grid;
+    /* justify-content: space-between; */
+    margin: 8px 0;
+    grid-template-columns: 270px auto;
+    align-items: center;
+}
+
+.name {
+    color: var(--Stone600);
+    font-weight: 500px;
+}
+
+.value {
+    color: var(--Brown800);
+    font-weight: bold;
+}
+
+@media(max-width: 768px) {
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        width: 50%;
+        padding: 15px;  
+    }
+
+    .Preparation {
+        padding: 8px;
+    }
+
+    .lists {
+        padding: 5px;
+    }
+
+    .instructions {
+        padding: 8px;
+    }
+
+    .instructions {
+        padding: 8px;
+    }
+
+    .numbers {
+        padding: 8px;
+    }
+
+    .nutrition {
+        padding: 5px;
+    }
+
+    .text {
+        padding: 8px;
+    }
+
+
+    .nutrition_row {
+        grid-template-columns: 1fr;
+        flex-direction: row;
+        margin-bottom: 6px;
+    }
+
+    .name {
+        font-size: 14px;
+       
+    }
+
+    .value {
+        font-size: 14px;
+       
+    }
+
+    .
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
